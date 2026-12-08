@@ -1,0 +1,17 @@
+{
+  "name": "hotel-housekeeping-api",
+  "version": "2.0.0",
+  "private": true,
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "node --env-file=.env api/index.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.10.0"
+  }
+}
